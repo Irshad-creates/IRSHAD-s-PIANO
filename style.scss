@@ -1,0 +1,108 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body {
+  font-family: 'Poppins', sans-serif;
+  height: 100%;
+  width:100%;
+  background:linear-gradient(to top, rgb(233, 89, 89), rgb(226, 68, 171))
+}
+
+main{
+    height: 100%;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+
+
+    .piano{
+        height: 450px;
+        width: 800px;
+        background-color: rgb(72, 72, 72);
+        border-radius: 10px;
+        position: relative;
+        padding: 20px;
+        // display: inline-block;
+
+        .whites{
+            display: flex;
+            height: 100%;
+            
+            .keys-white{
+                padding-top:150px ;
+                flex: 1;
+                width: 100%;
+                background-color: white;
+                border-radius: 10px;
+                font-size: 18px;
+                transition: transform 0.1s ease, box-shadow 0.1s ease;
+                box-shadow: 0 5px 10px rgba(0, 0, 0, 0.5);
+                
+                &:active,
+                &.pressed{
+                    transform: translateY(2px);
+                    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.7);
+                    scale: 0.95;
+                }
+            }
+        }
+
+        .blacks{
+            pointer-events: none;
+            position: absolute;
+            left: 120px;
+            top: 20px;
+            height: 55%;
+            width: calc(100% - 40px);
+             
+            .keys-black{
+                background-color: black;
+                pointer-events: auto;
+                height: 200px;
+                width:70px;
+                border-radius: 6px;
+                color: white;
+                font-size: 18px;
+                position: absolute;        // IMPORTANT
+                transform: translateX(-50%);
+                padding-top: 50PX;
+
+                &:active,
+                &.pressed{
+                    // transform: translateX(2px);
+                    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.7);
+                    background-color: rgb(48, 48, 48);
+                }
+            }
+            .keys-black:nth-child(2) {
+            left: 12%;   // B & C ke beech approx
+            }
+
+            .keys-black:nth-child(3) {
+                left: 24%;   // C & D ke beech approx
+            }
+
+            // 2nd row (right side group)
+            .keys-black:nth-child(4) {
+                left: 37%;   // A & B (dusri wali) ke beech
+            }
+
+            .keys-black:nth-child(5) {
+                left: 50%;   // B & C ke beech
+            }
+
+            .keys-black:nth-child(6) {
+                left: 62%;   // C & D ke beech
+            }            
+
+            .keys-black:nth-child(7) {
+                left: 75%;   // C & D ke beech
+            }
+        }
+    }
+}

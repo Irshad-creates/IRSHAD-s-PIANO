@@ -1,0 +1,90 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body {
+  font-family: "Poppins", sans-serif;
+  height: 100%;
+  width: 100%;
+  background: linear-gradient(to top, rgb(233, 89, 89), rgb(226, 68, 171));
+}
+
+main {
+  height: 100%;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  overflow: hidden;
+}
+main .piano {
+  height: 450px;
+  width: 800px;
+  background-color: rgb(72, 72, 72);
+  border-radius: 10px;
+  position: relative;
+  padding: 20px;
+}
+main .piano .whites {
+  display: flex;
+  height: 100%;
+}
+main .piano .whites .keys-white {
+  padding-top: 150px;
+  flex: 1;
+  width: 100%;
+  background-color: white;
+  border-radius: 10px;
+  font-size: 18px;
+  transition: transform 0.1s ease, box-shadow 0.1s ease;
+  box-shadow: 0 5px 10px rgba(0, 0, 0, 0.5);
+}
+main .piano .whites .keys-white:active, main .piano .whites .keys-white.pressed {
+  transform: translateY(2px);
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.7);
+  scale: 0.95;
+}
+main .piano .blacks {
+  pointer-events: none;
+  position: absolute;
+  left: 120px;
+  top: 20px;
+  height: 55%;
+  width: calc(100% - 40px);
+}
+main .piano .blacks .keys-black {
+  background-color: black;
+  pointer-events: auto;
+  height: 200px;
+  width: 70px;
+  border-radius: 6px;
+  color: white;
+  font-size: 18px;
+  position: absolute;
+  transform: translateX(-50%);
+  padding-top: 50PX;
+}
+main .piano .blacks .keys-black:active, main .piano .blacks .keys-black.pressed {
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.7);
+  background-color: rgb(48, 48, 48);
+}
+main .piano .blacks .keys-black:nth-child(2) {
+  left: 12%;
+}
+main .piano .blacks .keys-black:nth-child(3) {
+  left: 24%;
+}
+main .piano .blacks .keys-black:nth-child(4) {
+  left: 37%;
+}
+main .piano .blacks .keys-black:nth-child(5) {
+  left: 50%;
+}
+main .piano .blacks .keys-black:nth-child(6) {
+  left: 62%;
+}
+main .piano .blacks .keys-black:nth-child(7) {
+  left: 75%;
+}/*# sourceMappingURL=style.css.map */
